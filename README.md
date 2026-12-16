@@ -2,7 +2,7 @@
 
 검을 고르고 적의 공격 예고를 읽어 마왕성을 탈출하는 게임입니다. AI 코딩 도구로 만들고 고친 3D 액션 RPG 예시입니다.
 
-- 바로 하기: https://vibe-game-gallery.yoon2566.workers.dev/game-06
+- 바로 하기: https://yoon2566.github.io/vibe-game-06-hero-castle-escape/
 - 조작: WASD 이동 / J 공격 / K 능력 / Shift 회피
 - 살펴볼 점: 무기 선택과 보스 공격 예고
 
